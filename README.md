@@ -1,2 +1,3 @@
-# dungeon_crawler
-Canvas dungeon crawler.
+# CANVAS MOBA
+
+A MOBA game made with Canvas.
